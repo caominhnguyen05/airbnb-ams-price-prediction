@@ -1,0 +1,18 @@
+# data
+data/*.csv
+data/raw/
+*.zip
+
+# python
+__pycache__/
+*.pyc
+
+# notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# virtual env
+venv/
+.env
